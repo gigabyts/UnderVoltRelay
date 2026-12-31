@@ -18,6 +18,4 @@ I tried to minimize while creating a fair balance between the threshold and the 
 
 In the schematic I choose to create my own custom symbol instead of using a generic based on some resources from the Kicad Forum. I might have to improve the properties of it in the future.
 
-One thing I learned was that kicad doesn't really have a breadboard component so we had to abstract that away by connecting to the volt source or gnd which are at the same potential ie at the
-
-same connections of ideal wire.
+One thing I learned was that kicad doesn't really have a breadboard component so we had to abstract that away by connecting to the volt source or gnd which are at the same potential ie at the same connections of ideal wire.
